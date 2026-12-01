@@ -97,7 +97,7 @@ Baixo Guandu,43,0,0.5,0.0,1.0
 Baixo Guandu,44,0,0.0,0.0,1.0
 Baixo Guandu,45,0,0.0,0.0,1.5
 Baixo Guandu,46,0,0.0,0.0,1.25
-Baixo Guandu,47,0,0.0,0.0,2.0
+Baixo Guandu,47,3,0.0,0.0,2.0
 Baixo Guandu,48,0,1.0,0.0,3.0
 Baixo Guandu,49,0,1.0,0.0,4.0
 Baixo Guandu,50,0,1.0,0.0,6.0
@@ -145,11 +145,11 @@ Colatina,39,1,0.0,0.0,4.25
 Colatina,40,2,0.5,0.0,4.75
 Colatina,41,4,0.0,0.0,1.75
 Colatina,42,2,1.0,0.75,4.0
-Colatina,43,1,2.0,0.0,4.25
+Colatina,43,0,2.0,0.0,4.25
 Colatina,44,2,1.0,0.0,5.5
-Colatina,45,6,2.0,0.0,5.5
-Colatina,46,6,1.5,0.0,7.5
-Colatina,47,1,1.0,0.0,6.25
+Colatina,45,2,2.0,0.0,5.5
+Colatina,46,7,1.5,0.0,7.5
+Colatina,47,4,1.0,0.0,6.25
 Colatina,48,0,2.5,0.75,6.25
 Colatina,49,0,3.5,0.75,8.25
 Colatina,50,0,3.5,0.0,10.75
@@ -248,12 +248,12 @@ Linhares,38,12,19.0,9.75,31.75
 Linhares,39,7,19.0,5.75,28.75
 Linhares,40,5,23.5,2.75,35.5
 Linhares,41,1,14.5,1.75,24.75
-Linhares,42,5,16.5,6.0,35.75
-Linhares,43,5,28.0,9.75,37.5
-Linhares,44,8,22.0,8.25,32.25
-Linhares,45,7,14.0,8.5,37.0
-Linhares,46,8,20.5,4.5,42.25
-Linhares,47,0,19.5,3.5,29.5
+Linhares,42,3,16.5,6.0,35.75
+Linhares,43,4,28.0,9.75,37.5
+Linhares,44,5,22.0,8.25,32.25
+Linhares,45,4,14.0,8.5,37.0
+Linhares,46,7,20.5,4.5,42.25
+Linhares,47,7,19.5,3.5,29.5
 Linhares,48,0,19.0,8.75,45.0
 Linhares,49,0,19.0,6.75,67.75
 Linhares,50,0,22.0,8.0,57.5
@@ -303,7 +303,7 @@ Mantenópolis,41,1,0.0,0.0,0.0
 Mantenópolis,42,1,0.0,0.0,0.0
 Mantenópolis,43,0,0.0,0.0,0.0
 Mantenópolis,44,2,0.0,0.0,0.0
-Mantenópolis,45,0,0.0,0.0,0.0
+Mantenópolis,45,1,0.0,0.0,0.0
 Mantenópolis,46,0,0.0,0.0,0.0
 Mantenópolis,47,0,0.0,0.0,0.75
 Mantenópolis,48,0,0.0,0.0,0.0
@@ -408,8 +408,8 @@ Pancas,42,2,0.0,0.0,2.25
 Pancas,43,1,0.0,0.0,0.25
 Pancas,44,3,0.0,0.0,0.0
 Pancas,45,0,0.0,0.0,0.0
-Pancas,46,3,0.0,0.0,0.0
-Pancas,47,0,0.0,0.0,0.0
+Pancas,46,5,0.0,0.0,0.0
+Pancas,47,11,0.0,0.0,0.0
 Pancas,48,0,0.0,0.0,0.0
 Pancas,49,0,0.0,0.0,2.25
 Pancas,50,0,0.0,0.0,1.5
@@ -460,9 +460,9 @@ Rio Bananal,42,0,0.0,0.0,0.0
 Rio Bananal,43,0,0.0,0.0,0.0
 Rio Bananal,44,0,0.0,0.0,0.0
 Rio Bananal,45,0,0.0,0.0,0.0
-Rio Bananal,46,2,0.0,0.0,0.0
-Rio Bananal,47,0,0.0,0.0,0.0
-Rio Bananal,48,0,0.0,0.0,1.0
+Rio Bananal,46,1,0.0,0.0,0.0
+Rio Bananal,47,4,0.0,0.0,0.0
+Rio Bananal,48,2,0.0,0.0,1.0
 Rio Bananal,49,0,0.0,0.0,0.0
 Rio Bananal,50,0,0.0,0.0,0.0
 Rio Bananal,51,0,0.0,0.0,0.25
@@ -513,7 +513,7 @@ Sooretama,43,0,0.0,0.0,0.0
 Sooretama,44,0,0.0,0.0,1.0
 Sooretama,45,1,0.0,0.0,0.5
 Sooretama,46,0,0.0,0.0,0.25
-Sooretama,47,0,0.5,0.0,1.75
+Sooretama,47,3,0.5,0.0,1.75
 Sooretama,48,0,0.5,0.0,3.0
 Sooretama,49,0,0.0,0.0,1.0
 Sooretama,50,0,0.0,0.0,2.5
@@ -560,7 +560,7 @@ São Domingos do Norte,38,0,0.0,0.0,0.0
 São Domingos do Norte,39,0,0.0,0.0,0.0
 São Domingos do Norte,40,0,0.5,0.0,1.0
 São Domingos do Norte,41,0,0.0,0.0,0.0
-São Domingos do Norte,42,1,0.0,0.0,0.25
+São Domingos do Norte,42,0,0.0,0.0,0.25
 São Domingos do Norte,43,2,0.0,0.0,1.0
 São Domingos do Norte,44,2,0.0,0.0,0.0
 São Domingos do Norte,45,0,0.0,0.0,0.25
@@ -617,8 +617,8 @@ São Gabriel da Palha,43,0,0.0,0.0,1.0
 São Gabriel da Palha,44,0,0.0,0.0,1.0
 São Gabriel da Palha,45,1,0.0,0.0,1.75
 São Gabriel da Palha,46,2,0.0,0.0,1.0
-São Gabriel da Palha,47,0,0.0,0.0,2.0
-São Gabriel da Palha,48,0,0.0,0.0,2.75
+São Gabriel da Palha,47,2,0.0,0.0,2.0
+São Gabriel da Palha,48,2,0.0,0.0,2.75
 São Gabriel da Palha,49,0,0.0,0.0,2.25
 São Gabriel da Palha,50,0,0.0,0.0,1.5
 São Gabriel da Palha,51,0,0.0,0.0,2.25
@@ -666,11 +666,11 @@ São Roque do Canaã,40,0,0.0,0.0,0.25
 São Roque do Canaã,41,0,0.0,0.0,0.25
 São Roque do Canaã,42,0,0.0,0.0,0.25
 São Roque do Canaã,43,0,0.0,0.0,0.0
-São Roque do Canaã,44,1,0.0,0.0,1.0
-São Roque do Canaã,45,1,0.0,0.0,1.25
-São Roque do Canaã,46,3,0.0,0.0,0.75
-São Roque do Canaã,47,0,0.0,0.0,1.25
-São Roque do Canaã,48,0,0.0,0.0,1.0
+São Roque do Canaã,44,0,0.0,0.0,1.0
+São Roque do Canaã,45,0,0.0,0.0,1.25
+São Roque do Canaã,46,1,0.0,0.0,0.75
+São Roque do Canaã,47,8,0.0,0.0,1.25
+São Roque do Canaã,48,1,0.0,0.0,1.0
 São Roque do Canaã,49,0,0.0,0.0,2.25
 São Roque do Canaã,50,0,0.0,0.0,0.5
 São Roque do Canaã,51,0,0.0,0.0,0.0
@@ -720,8 +720,8 @@ Vila Valério,42,0,0.0,0.0,0.0
 Vila Valério,43,0,0.0,0.0,0.0
 Vila Valério,44,0,0.0,0.0,0.25
 Vila Valério,45,0,0.0,0.0,0.0
-Vila Valério,46,0,0.0,0.0,0.25
-Vila Valério,47,0,0.0,0.0,1.0
+Vila Valério,46,1,0.0,0.0,0.25
+Vila Valério,47,1,0.0,0.0,1.0
 Vila Valério,48,0,0.0,0.0,1.25
 Vila Valério,49,0,0.0,0.0,0.25
 Vila Valério,50,0,0.0,0.0,2.25
